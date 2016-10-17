@@ -1,6 +1,7 @@
 ###get docker image
 1.pull docker image
 sudo docker pull uncledrewgo/ss-mysql-separate
+
 2.build docker image
 git clone https://github.com/UncleDrewGo/ss-mysql-separate.git
 docker build .
