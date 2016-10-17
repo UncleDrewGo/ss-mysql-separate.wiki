@@ -18,6 +18,6 @@ sudo docker exec -it < container id > /bin/bash
 
 cd /opt/ss-mysql
 
-./mysql-backup.sh
+./mysql-backup.sh dbName
 
-./mysql-import.sh
+./mysql-import.sh xxx.sql
