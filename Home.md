@@ -15,6 +15,9 @@ sudo docker run -itd --name ss-mysql -v /xxx/backup:/opt/ss-mysql/backup uncledr
 
 ###sql dump and import
 sudo docker exec -it < container id > /bin/bash
+
 cd /opt/ss-mysql
+
 ./mysql-backup.sh
+
 ./mysql-import.sh
