@@ -11,7 +11,7 @@ docker build .
 docker tag <image id> uncledrewgo/ss-mysql-separate
 
 ###run container
-sudo docker run -itd --name ss-mysql -v /YourCustomDir/backup:/opt/ss-mysql/backup uncledrewgo/ss-mysql-separate
+sudo docker run -itd -p 3306:3306 --name ss-mysql -v /YourCustomDir/backup:/opt/ss-mysql/backup uncledrewgo/ss-mysql-separate
 
 ###sql dump and import
 sudo docker exec -it < container id > /bin/bash
